@@ -1,1 +1,1 @@
-[https://docs.google.com/document/d/1Tmsy1P-KjiDmQbTYXos3URJsO58na4888SCS_LA8aO8/edit?usp=sharing](Google Drive PDF of White Paper)
+[Google Drive PDF of White Paper](https://docs.google.com/document/d/1Tmsy1P-KjiDmQbTYXos3URJsO58na4888SCS_LA8aO8/edit?usp=sharing)
