@@ -1,1 +1,2 @@
-[Google Drive PDF of White Paper](https://docs.google.com/document/d/1Tmsy1P-KjiDmQbTYXos3URJsO58na4888SCS_LA8aO8/edit?usp=sharing)
+Disregard the sybil attack section of this paper as the proposed solution will not work. I do, however, have a new idea that I'm working on
+[Google Drive PDF of White Paper](https://drive.google.com/file/d/1cSbb_PStnTXX8f6ezmw_9ezsP9_GiA_P/view?usp=sharing)
